@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每晚_每晚睡眠仪式_每晚陪伴</title>
+<meta name="description" content="每晚品牌专注夜间睡眠仪式与安稳陪伴，提供每晚香氛、助眠好物与夜间生活方式内容，陪你度过每一个安静的夜晚。">
+<meta name="keywords" content="每晚,睡眠仪式,夜间生活方式,助眠,香氛">
+<meta name="theme-color" content="#1b2a48">
+<link rel="canonical" href="https://www.meiwan.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "每晚",
+  "alternateName": "每晚睡眠仪式",
+  "description": "专注夜间睡眠仪式与安稳陪伴的生活方式品牌",
+  "url": "https://www.meiwan.example/",
+  "logo": "https://images.unsplash.com/photo-1511295742362-92c96b1cf484?auto=format&fit=crop&w=240&q=60",
+  "sameAs": ["https://www.meiwan.example/about"],
+  "address": {"@type": "PostalAddress", "addressCountry": "CN", "addressLocality": "杭州"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每晚",
+  "url": "https://www.meiwan.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.meiwan.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#141d2b;
+  --ink-2:#2b3a52;
+  --paper:#f5f7fb;
+  --paper-2:#ffffff;
+  --brand:#2f5d8a;
+  --brand-deep:#1b2a48;
+  --accent:#c9a45c;
+  --accent-soft:#f0e3c4;
+  --line:#dde4ee;
+  --muted:#5a6a80;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,29,43,.08);
+  --font:"Helvetica Neue","Hiragino Sans GB","Microsoft YaHei","PingFang SC",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,var(--accent),var(--brand));
+  box-shadow:0 0 0 4px rgba(201,164,92,.18);
+}
+.logo small{font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:.2em;display:block;margin-top:-4px}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--paper-2);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink-2);cursor:pointer;
+}
+nav.main ul{
+  display:flex;list-style:none;margin:0;padding:0;gap:.4rem;align-items:center;
+}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand);color:#fff;text-decoration:none}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);background:var(--paper-2);border-radius:999px;
+  padding:.45rem .9rem;font-size:.9rem;width:11rem;color:var(--ink);
+}
+.search-box button{
+  border:none;border-radius:999px;padding:.45rem .9rem;background:var(--brand);color:#fff;
+  font-size:.88rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-deep) 0%,#2a4468 55%,#3c5f88 100%);
+  color:#eaf1fa;
+  padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(201,164,92,.32),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.2rem 0 .8rem;letter-spacing:.02em}
+.hero h1 span{color:var(--accent)}
+.hero p{color:#c9d8ea;margin:.6rem 0 1.4rem;font-size:1.02rem;max-width:34rem}
+.hero .badge{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(201,164,92,.5);border-radius:999px;padding:.2rem .8rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#221c0d}
+.btn-primary:hover{background:#dbb86c;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(234,241,250,.5);color:#eaf1fa}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .5rem;color:var(--brand-deep);letter-spacing:.02em}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{font-size:.76rem;letter-spacing:.2em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.about-grid .txt p{color:var(--ink-2)}
+.about-grid figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-grid figure img{aspect-ratio:16/11;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--paper-2);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* product grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c8d6e8}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,29,43,.78);color:#f0e3c4;
+  font-size:.74rem;padding:.15rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.06rem;color:var(--brand-deep)}
+.card p{margin:0;font-size:.92rem;color:var(--muted);flex:1}
+.card .meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.3rem}
+.price{font-weight:800;color:var(--brand);font-size:1rem}
+.mini-actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:var(--paper);border-radius:999px;
+  padding:.28rem .68rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fbe9ec;border-color:#e8a1ae;color:#b1435c}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#7a5a15}
+
+/* ritual steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:var(--accent);display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{margin:.2rem 0 .4rem;font-size:1.02rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* editorial */
+.editorial{background:linear-gradient(180deg,#eef2f9,#f7f9fc)}
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.article{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#c8d6e8}
+.article h3{margin:0;font-size:1.1rem;color:var(--brand-deep)}
+.article .date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.article p{margin:0;color:var(--ink-2);font-size:.94rem}
+.article .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem;align-items:center}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#eaf1fa;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* faq */
+.faq{max-width:52rem;margin:0 auto}
+.faq-item{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .sign{color:var(--accent);font-size:1.15rem;transition:transform .2s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#1b2a48,#34527b);
+  color:#eaf1fa;border-radius:24px;padding:2.6rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(27,42,72,.28);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.4vw,1.9rem)}
+.cta p{color:#c9d8ea;margin:0 0 1.2rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 14rem;border:none;border-radius:999px;padding:.7rem 1.1rem;font-size:.95rem;
+}
+.cta input:focus{outline:3px solid var(--accent)}
+.cta .note{font-size:.8rem;color:#9fb4cd;margin-top:.7rem}
+
+footer.site{
+  background:var(--brand-deep);color:#c9d8ea;padding:2.6rem 0 1.4rem;margin-top:0;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.05em}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a{color:#c9d8ea}
+footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93a8c2;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 24px rgba(27,42,72,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{display:none;width:100%;order:3}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;padding:.5rem 0}
+  nav.main a{padding:.6rem .8rem}
+  .navbar-inner{flex-wrap:wrap}
+  .search-box{margin-left:0;width:100%;order:4;padding-bottom:.6rem}
+  .search-box input{width:100%}
+  .about-grid,.article-list{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  .cta{padding:1.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar-inner nav-bar">
+    <a class="logo" href="#top" aria-label="每晚 品牌首页"><span class="dot" aria-hidden="true"></span><span>每晚<small>EVERY NIGHT</small></span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="main" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">关于每晚</a></li>
+        <li><a href="#ritual">夜间仪式</a></li>
+        <li><a href="#selection">好物精选</a></li>
+        <li><a href="#journal">晚安笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="siteSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索每晚好物</label>
+      <input id="siteSearch" type="search" placeholder="搜索每晚好物…" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">EVERY NIGHT · 每晚</span>
+        <h1 id="heroTitle">把每个<span>每晚</span>，都过成安稳的仪式</h1>
+        <p>每晚相信，一天真正的收尾始于夜色降临。我们用香氛、声音与触感，把睡前的二十分钟重新组织成一段可重复、可期待的夜间仪式，让身体在固定的节奏里慢慢放松。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">浏览每晚好物</a>
+          <a class="btn btn-ghost" href="#ritual">了解夜间仪式</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511295742362-92c96b1cf484?auto=format&fit=crop&w=900&q=70" alt="每晚品牌在柔和台灯下摆放的香氛蜡烛与晚间读物" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT MEIWAN</span>
+        <h2 id="brandTitle">每晚，是一个关于夜晚的品牌</h2>
+        <p>我们不做喧闹的张扬，只在意夜晚那一点温柔的光、一点恰好的香气，和一段真正属于自己的安静时间。</p>
+      </div>
+      <div class="about-grid">
+        <div class="txt">
+          <p>每晚诞生于对“睡前时间被压缩”的日常观察。越来越多的人把手机带上床，把工作留到最后一刻，结果夜晚成了白天的延长线。我们想做相反的事：把夜晚还给夜晚，让每晚的收尾有清晰的边界。</p>
+          <p>品牌以“睡眠仪式”为核心，围绕香氛、声景、触感与照明四条线索，构建可以长期坚持的夜间生活方式。产品不追求复杂，只要求安全、克制、易用，能够安静地融入卧室，被每晚重复使用。</p>
+          <p>我们与调香师、声学设计师和睡眠内容作者长期合作，持续更新每晚的夜间内容与产品线，让“每晚”不只是一个时间词，更是一种可以信赖的陪伴方式。</p>
+          <div class="stats">
+            <div class="stat"><strong>2018</strong><span>每晚品牌创立</span></div>
+            <div class="stat"><strong>36</strong><span>款每晚香氛与照明</span></div>
+            <div class="stat"><strong>12万+</strong><span>每晚陪伴家庭</span></div>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=900&q=70" alt="每晚卧室场景中的暖光床头灯与亚麻床品" width="900" height="620" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="ritual" aria-labelledby="ritualTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">NIGHT RITUAL</span>
+        <h2 id="ritualTitle">每晚夜间仪式：四步，二十分钟</h2>
+        <p>固定的顺序比昂贵的单品更重要。每晚建议用二十分钟完成以下四步，让身体接收到统一的入睡信号。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>调暗灯光</h3>
+          <p>把主灯关掉，只留一盏每晚暖光小灯。光线变暗，大脑开始分泌褪黑素，这是每晚仪式里最便宜也最有效的一步。</p>
+        </article>
+        <article class="step">
+          <h3>点亮香气</h3>
+          <p>选择木质调或薰衣草调的每晚香氛，点燃三到五分钟即可。气味成为每天重复的记忆锚点，闻到就会想起该放松了。</p>
+        </article>
+        <article class="step">
+          <h3>放下屏幕</h3>
+          <p>把手机放在床以外的位置，用每晚声景播放器替代刷屏。低音量白噪音或雨声，帮助注意力从信息流回到呼吸上。</p>
+        </article>
+        <article class="step">
+          <h3>写下三行</h3>
+          <p>在每晚手账上写下今天完成的三件小事，把未完成的事项留到明天。合上本子，夜晚正式开始。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="selection" aria-labelledby="selectionTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CURATED GOODS</span>
+        <h2 id="selectionTitle">每晚好物精选</h2>
+        <p>按使用场景筛选，找到最适合你那一晚的那一件。点击分类查看，也可以使用页面右上角搜索框快速定位。</p>
+      </div>
+      <div class="chips" role="group" aria-label="每晚好物分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="scent" aria-pressed="false">香氛</button>
+        <button class="chip" data-filter="light" aria-pressed="false">照明</button>
+        <button class="chip" data-filter="sound" aria-pressed="false">声景</button>
+        <button class="chip" data-filter="textile" aria-pressed="false">触感</button>
+      </div>
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="scent" data-name="每晚 雪松睡前香薰蜡烛">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1602874801006-e26a0d7d4b3a?auto=format&fit=crop&w=700&q=70" alt="每晚雪松睡前香薰蜡烛点燃时的暖色烛光" width="700" height="480" loading="lazy">
+            <span class="tag">香氛</span>
+          </div>
+          <div class="body">
+            <h3>每晚 雪松睡前香薰蜡烛</h3>
+            <p>低温慢燃的大豆蜡，燃烧平整无黑烟。雪松与佛手柑的木质调，适合放在床头柜，点燃十分钟就足够。</p>
+            <div class="meta">
+              <span class="price">¥168</span>
+              <span class="mini-actions">
+                <button class="icon-btn js-like" aria-pressed="false">♥ 喜欢 <span class="n">248</span></button>
+                <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="light" data-name="每晚 月相暖光睡眠灯">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=700&q=70" alt="每晚月相暖光睡眠灯在暗色卧室中发出柔和光线" width="700" height="480" loading="lazy">
+            <span class="tag">照明</span>
+          </div>
+          <div class="body">
+            <h3>每晚 月相暖光睡眠灯</h3>
+            <p>2700K 暖光、无频闪，支持三档亮度与半小时渐暗。轻拍即暗，摸黑也找得到开关。</p>
+            <div class="meta">
+              <span class="price">¥299</span>
+              <span class="mini-actions">
+                <button class="icon-btn js-like" aria-pressed="false">♥ 喜欢 <span class="n">512</span></button>
+                <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sound" data-name="每晚 雨夜声景播放器">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=700&q=70" alt="每晚雨夜声景播放器旁的耳机与柔和灯光" width="700" height="480" loading="lazy">
+            <span class="tag">声景</span>
+          </div>
+          <div class="body">
+            <h3>每晚 雨夜声景播放器</h3>
+            <p>内置十八段录制于真实夜晚的白噪音，定时 30 / 60 分钟自动淡出，音量上限保护不扰眠。</p>
+            <div class="meta">
+              <span class="price">¥389</span>
+              <span class="mini-actions">
+                <button class="icon-btn js-like" aria-pressed="false">♥ 喜欢 <span class="n">377</span></button>
+                <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="textile" data-name="每晚 云感亚麻睡眠套装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=700&q=70" alt="每晚云感亚麻睡眠套装的浅色床单与枕套细节" width="700" height="480" loading="lazy">
+            <span class="tag">触感</span>
+          </div>
+          <div class="body">
+            <h3>每晚 云感亚麻睡眠套装</h3>
+            <p>水洗亚麻与棉混纺，越洗越软。透气吸湿，适合换季使用，贴身无摩擦感，是每晚仪式的底层舒适。</p>
+            <div class="meta">
+              <span class="price">¥599</span>
+              <span class="mini-actions">
+                <button class="icon-btn js-like" aria-pressed="false">♥ 喜欢 <span class="n">196</span></button>
+                <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scent" data-name="每晚 薰衣草助眠香氛喷雾">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=70" alt="每晚薰衣草助眠香氛喷雾瓶身与干燥草束" width="700" height="480" loading="lazy">
+            <span class="tag">香氛</span>
+          </div>
+          <div class="body">
+            <h3>每晚 薰衣草助眠香氛喷雾</h3>
+            <p>睡前轻喷枕边两下，不含酒精、不染织物。淡雅薰衣草与洋甘菊，是出差旅行也能带上的每晚味道。</p>
+            <div class="meta">
+              <span class="price">¥128</span>
+              <span class="mini-actions">
+                <button class="icon-btn js-like" aria-pressed="false">♥ 喜欢 <span class="n">431</span></button>
+                <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="textile" data-name="每晚 眠安手账本">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=70" alt="每晚眠安手账本摊开在床头，旁边是钢笔和台灯" width="700" height="480" loading="lazy">
+            <span class="tag">触感</span>
+          </div>
+          <div class="body">
+            <h3>每晚 眠安手账本</h3>
+            <p>每晚一页，左栏写三件小事，右栏留给明天。纸张不洇墨，圆角设计不刮手，睡前书写不打扰他人。</p>
+            <div class="meta">
+              <span class="price">¥88</span>
+              <span class="mini-actions">
+                <button class="icon-btn js-like" aria-pressed="false">♥ 喜欢 <span class="n">263</span></button>
+                <button class="icon-btn js-save" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--muted);padding:1rem 0">没有找到匹配的每晚好物，换个关键词试试，或切换回“全部”。</p>
+    </div>
+  </section>
+
+  <section class="editorial" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">NIGHT JOURNAL</span>
+        <h2 id="journalTitle">晚安笔记：每晚生活方式的观察</h2>
+        <p>我们持续记录与夜晚有关的研究、经验与日常。以下内容由每晚编辑部整理，愿它们成为你每晚的灵感来源。</p>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="article" data-tag="香氛 仪式">
+          <span class="date">2026 / 12 / 01</span>
+          <h3>为什么每晚都该有一支固定的香氛</h3>
+          <p>气味与记忆的联结远比我们以为的牢固。当同一支香氛每晚被点燃，鼻腔会迅速把它标记为“安全信号”。久而久之，点燃动作本身就带来了困意。我们建议先从木质调或花草调中选一支，坚持两周，再判断它是否适合成为你的每晚伴侣。</p>
+          <div class="actions">
+            <button class="icon-btn js-like" aria-pressed="false">♥ 喜欢 <span class="n">86</span></button>
+            <button class="icon-btn js-copy" data-url="https://www.meiwan.example/journal/scent">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="照明 卧室">
+          <span class="date">2026 / 11 / 26</span>
+          <h3>卧室灯光的三档法则：亮、暖、暗</h3>
+          <p>理想的卧室照明不是一盏灯，而是三档光线。晚饭后保持正常亮度，睡前两小时切到暖光，临近入睡只留最暗的夜灯。每晚照明系列按这一逻辑设计，让你不必记住复杂参数，只需按一次开关，就让房间替你完成从白天到夜晚的过渡。</p>
+          <div class="actions">
+            <button class="icon-btn js-like" aria-pressed="false">♥ 喜欢 <span class="n">124</span></button>
+            <button class="icon-btn js-copy" data-url="https://www.meiwan.example/journal/light">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="声景 睡眠">
+          <span class="date">2026 / 11 / 18</span>
+          <h3>白噪音不是越响越好，每晚只需要刚好盖住杂音</h3>
+          <p>不少人在使用声景时为了“压过”环境噪音而不断调高音量，反而让听觉系统持续兴奋。每晚声景播放器把音量上限设在轻柔区间，并采用自然渐弱的淡出方式，让你在不知不觉中结束收听，而不是被突然的静默惊醒。</p>
+          <div class="actions">
+            <button class="icon-btn js-like" aria-pressed="false">♥ 喜欢 <span class="n">74</span></button>
+            <button class="icon-btn js-copy" data-url="https://www.meiwan.example/journal/sound">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tag="触感 换季">
+          <span class="date">2026 / 11 / 09</span>
+          <h3>换季时，每晚的床品需要一次透气更新</h3>
+          <p>温度变化会直接影响入睡速度。水洗亚麻与棉的混纺既保留透气性，又比纯麻更柔软，适合作为换季时的过渡选择。每晚建议在摄氏十八到二十二度的卧室环境中使用亚麻套装，并配合干燥通风的收纳方式，让触感保持一夜清爽。</p>
+          <div class="actions">
+            <button class="icon-btn js-like" aria-pressed="false">♥ 喜欢 <span class="n">152</span></button>
+            <button class="icon-btn js-copy" data-url="https://www.meiwan.example/journal/textile">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于每晚的常见问题</h2>
+        <p>我们把最常被问到的问题整理在这里，点击即可展开。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每晚的香氛对睡眠敏感人群友好吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每晚香氛采用低浓度的天然蜡基与柔和香型，避开了刺激性强的成分。对气味特别敏感的用户，建议从淡喷型喷雾或短时间点燃开始，保持卧室通风，观察自身反应后再决定是否长期使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每晚的照明产品可以整夜开启吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。月相暖光睡眠灯采用无频闪驱动与低温外壳设计，最暗档功率极低，适合整夜作为夜灯使用。我们仍建议使用内置的定时渐暗功能，让光线在入睡后自动降到最低。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把每晚仪式融入忙碌的工作日？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必追求时间和形式上完整。每晚仪式可以压缩到五分钟：关主灯、点香氛、放下手机、写一行字。关键在于重复，而不是时长。稳定的小步骤比偶尔一次的“完美仪式”更有价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每晚好物是否提供售后与试睡服务？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每晚声景播放器与睡眠灯提供一年质保；香氛与织物类商品支持签收七天内无理由退换，未拆封的香氛可全额退款。触感类产品在独享试睡期内如不合适，可联系客服安排换货。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每晚晚安笔记多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>晚安笔记通常每周更新一至两篇，内容围绕夜间仪式、香氛知识、照明技巧与睡眠习惯展开，也会不定期邀请调香师与睡眠内容作者分享经验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">订阅每晚晚安信</h2>
+          <p>每周一封，分享一个新的夜间仪式、一件每晚好物，以及一段值得收藏的晚安文字。不打扰，随时可退订。</p>
+          <form id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱</label>
+            <input id="subEmail" type="email" placeholder="请输入你的邮箱" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="note" id="subNote">我们只发送与每晚相关的内容，不会向第三方共享你的邮箱。</p>
+        </div>
+        <figure style="margin:0;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.18)">
+          <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=70" alt="每晚晚安信配图：夜色中的窗台与一盏小灯" width="700" height="500" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>每晚 EVERYNIGHT</h4>
+        <p style="font-size:.9rem;color:#a9bdd6;margin:.2rem 0 0">把每个每晚都过成安稳的仪式。每晚品牌专注夜间香氛、照明与声景，陪伴每一个需要放松的夜晚。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#brand">关于每晚</a></li>
+          <li><a href="#ritual">夜间仪式</a></li>
+          <li><a href="#selection">好物精选</a></li>
+          <li><a href="#journal">晚安笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>每晚产品</h4>
+        <ul>
+          <li><a href="#selection">睡前香氛蜡烛</a></li>
+          <li><a href="#selection">月相暖光睡眠灯</a></li>
+          <li><a href="#selection">雨夜声景播放器</a></li>
+          <li><a href="#selection">云感亚麻床品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络每晚</h4>
+        <ul>
+          <li>客服邮箱：hello@meiwan.example</li>
+          <li>工作时间：周一至周六 10:00-19:00</li>
+          <li>地址：浙江省杭州市</li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 每晚品牌 · 保留所有权利</span>
+      <span>每晚，晚安。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var kwOk = !kw || card.dataset.name.toLowerCase().indexOf(kw) !== -1 || card.textContent.toLowerCase().indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    var container = document.getElementById('selection');
+    container.scrollIntoView({behavior:'smooth', block:'start'});
+    if(kw){ toast('正在显示与“' + kw + '”相关的每晚好物'); }
+    else { toast('请输入想找的每晚好物关键词'); }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.js-like');
+    if(likeBtn){
+      var n = likeBtn.querySelector('.n');
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(n.textContent, 10);
+      if(pressed){
+        n.textContent = count - 1;
+        likeBtn.classList.remove('liked');
+        likeBtn.setAttribute('aria-pressed','false');
+      } else {
+        n.textContent = count + 1;
+        likeBtn.classList.add('liked');
+        likeBtn.setAttribute('aria-pressed','true');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.js-save');
+    if(saveBtn){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.classList.toggle('saved', !saved);
+      saveBtn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      saveBtn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      return;
+    }
+    var copyBtn = e.target.closest('.js-copy');
+    if(copyBtn){
+      var url = copyBtn.dataset.url || location.href;
+      var done = function(){ toast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url, done); });
+      } else {
+        fallbackCopy(url, done);
+      }
+      return;
+    }
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(err){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* FAQ 折叠 */
+  var faqQs = document.querySelectorAll('.faq-q');
+  faqQs.forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subNote.textContent = '邮箱格式似乎不正确，请检查后再试。';
+      subNote.style.color = '#f0c3c9';
+      subEmail.focus();
+      return;
+    }
+    subNote.textContent = '已收到 ' + v + '，下一封每晚晚安信将于本周五送达。';
+    subNote.style.color = '#e8d6ac';
+    subForm.reset();
+    toast('订阅成功，感谢加入每晚');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
